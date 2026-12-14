@@ -6,7 +6,7 @@ The mission of the **Entity Authentication Working Group** (the "EAWG") is to de
 
 **Initial Working Group Chair(s)**: Adam Fiock (ssl.com)
 
-**Initial Team Contact(s)**: Stephen Davidson (DigiCert), Trevoli Ponds-White (Amazon Web Services), Chad Dandar (Cisco Systems)
+**Initial Team Contact(s)**: Stephen Davidson (DigiCert), Trevoli Ponds-White (Amazon Web Services), Chad Dandar (Cisco Systems), Aaron Poulsen (ssl.com)
 
 **Meeting Schedule**: Generally a teleconference every two weeks, and Face to Face meetings in conjunction with Forum meetings.
 
@@ -22,7 +22,7 @@ Authentication using X.509 certificates is long established in enterprise and bi
 
 Until recently, this gap was partly obscured because certificates issued under the TLS Baseline Requirements commonly asserted both `id-kp-serverAuth` and `id-kp-clientAuth`. Root program policies are removing that entanglement in favour of single-purpose hierarchies. That direction is not revisited by this Charter. Its consequence, however, is that certificates used for non-browser entity authentication between unaffiliated parties will be issued outside any Forum guideline, with no agreed validation practices, no certificate profile, and no audit scheme addressed to their particular risks.
 
-The purpose of the EAWG is to close that gap. The Working Group will first establish, and document, a set of client authentication use cases which require a shared trust framework. It will then develop requirements sufficient to make such certificates interoperable and their issuance auditable. A later goal may include the creation of voluntary baseline targets for private PKI that wish to pursue audit.
+The purpose of the EAWG is to close that gap. The Working Group will establish, and document, a set of client authentication use cases which require a shared trust framework. It will develop requirements sufficient to make such certificates interoperable and their issuance auditable. A later goal may include the creation of voluntary baseline targets for private PKI that wish to pursue audit.
 
 The Working Group will leverage existing work rather than duplicate it. Validation methods in the TLS Baseline Requirements and the S/MIME Baseline Requirements, the certificate profile conventions established by both, and the identity frameworks used by ETSI EN 319 411-1 and by sectoral schemes such as the ASC X9 PKI are all expected to inform the Working Group's deliverables. The Working Group will coordinate with the Server Certificate Working Group and the S/MIME Certificate Working Group so that requirements do not conflict or overlap.
 
